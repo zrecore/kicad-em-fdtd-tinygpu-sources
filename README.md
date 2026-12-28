@@ -37,8 +37,8 @@ python3.12 -m venv venv && venv/bin/python -m pip install --no-index --find-link
 The driver source: `tar -xzf tinygrad-pr17776-4ccc1000e-tbgpu.tar.gz` gives a folder with `extra/usbgpu/tbgpu`,
 which kicad-em-fdtd's `scripts/tinygpu/intel-setup.sh verify-source --tinygrad <that folder>` accepts in place of a
 tinygrad checkout (it needs no git; it checks every file against the pinned hashes). Status: every file verified
-against those hashes; **a build from this copy has not been tried yet** (the tested build was made in a full
-tinygrad checkout).
+against those hashes, and on 2026-12-28 the patched copy built once on an Intel Mac with Xcode 26.3 (17C529)
+outside a full tinygrad checkout (version 1.0.0 (4), both signatures valid); that build was not installed or run.
 
 License: both archived files are tinygrad's, MIT, "Copyright (c) 2024, the tiny corp"; `LICENSE` here is tinygrad's
 notice, and it is also inside the tarball and the wheel. This README and `SHA256SUMS` are kicad-em-fdtd's (MIT).
